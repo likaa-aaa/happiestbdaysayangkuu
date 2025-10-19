@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, Rama!!</title>
+<style>
+:root {
+  --bg: #f0f8ff;
+  --text: #808080;
+  --btn: #2d4aa1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+}
+.container {
+  max-width: 700px;
+  margin: auto;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.slide {
+  display: none;
+  text-align: center;
+  width: 100%;
+}
+.slide.active { display: block; }
+img { max-width: 100%; border-radius: 12px; margin-bottom: 15px; }
+h1 { font-size: 32px; margin: 10px 0; color: var(--btn); }
+p { font-size: 18px; margin: 8px 0 20px; color: var(--btn); }
+input[type=text] {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 2px solid #cce;
+  width: 200px;
+  font-size: 16px;
+}
+button {
+  background: var(--btn);
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 22px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover { transform: scale(1.05); }
+.typing {
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: left;
+  white-space: pre-wrap;
+  color: var(--btn);
+  min-height: 200px;
+  background: rgba(255,255,255,0.7);
+  border-radius: 10px;
+  padding: 15px;
+}
+@media(max-width:520px){ h1{font-size:26px} }
+.wiggle-btn {
+  background: #2d4aa1;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 28px;
+  font-size: 17px;
+  cursor: pointer;
+  animation: wiggle 2s infinite ease-in-out;
+  transition: transform 0.2s;
+  box-shadow: 0 0 12px rgba(45, 74, 161, 0.3);
+}
+.wiggle-btn:hover { transform: scale(1.08); }
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-1.5deg); }
+  50% { transform: rotate(1.5deg); }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<!-- SLIDE 1 -->
+<section id="s1" class="slide active">
+  <img src="https://i.pinimg.com/736x/eb/4d/e6/eb4de600dae5d17b6b44090c23649af6.jpg" alt="cute gif" style="max-width:300px;">
+  <h1>hiii kamu yang ulang tahunnya hari iniii 😚🎂</h1>
+  <p>aku udah nyiapin sesuatu yang spesial nih buat kamu~ tapi eits, sebelum itu... aku mau tau dulu dong 😋💕</p>
+  <p>siapa sih nama manis yang lagi ulang tahun hari ini?</p>
+  <div style="margin-top:15px;">
+    <input id="nameField" type="text" placeholder="tulis namamu di sini yaa ✨">
+    <button id="startBtn" onclick="checkName()">udah~ tap sini 💞</button>
+  </div>
+</section>
+
+<!-- SLIDE 2 -->
+<section id="s2" class="slide">
+  <img src="https://i.pinimg.com/originals/48/f5/d4/48f5d47d485d6e52791cdb3a158ce7eb.gif" alt="birthday cute gif">
+  <h1>happy birthday my favorite human!! 💕</h1>
+  <p>aka the one who makes my heart go “dug dug” every day 😚💘</p>
+  <p>there's more waiting, click to find out 💖✨</p>
+  <button onclick="next('s3')">&lt;3</button>
+</section>
+
+<!-- SLIDE 3 -->
+<section id="s3" class="slide">
+  <img src="https://i.pinimg.com/originals/6b/1e/b7/6b1eb75915c0359234e21b6557120279.gif" alt="Heart Love Cat">
+  <h1>you’re the birthday boy 🎉💖</h1>
+  <p>hari ini tuh spesial banget, tapi kamu selalu bikin tiap hari terasa istimewa juga 🥺💞</p>
+  <p>kadang aku mikir, gimana bisa sih aku seberuntung ini punya kamu 😚</p>
+  <button onclick="next('s4')">⸜(｡˃ ᵕ ˂ )⸝♡</button>
+</section>
+
+<!-- SLIDE 4 -->
+<section id="s4" class="slide">
+  <img src="https://i.pinimg.com/originals/d2/4d/48/d24d48006c777d53873392cb2b3b6f14.gif" alt="Mail Heart Gif">
+  <h1>okay okayy hehe 💌</h1>
+  <p>aku ada sesuatu yang kecil tapi dari hati buat kamu 🎂💐</p>
+  <p>bacanya pelan-pelan ya, biar tiap kata bisa nyentuh hatimu kayak kamu nyentuh hatiku 🤭💞</p>
+  <button onclick="next('s5')">okaaayy&lt;3</button>
+</section>
+
+<!-- SLIDE 5 -->
+<section id="s5" class="slide">
+  <img src="https://i.pinimg.com/736x/33/c4/87/33c4874d2f25b26f178bf6438ce47670.jpg" alt="cute flower image">
+  <h1 style="font-size:30px;">you deserve all the love in the world today and always 💐💖</h1>
+  <p style="font-size:18px;">aku nggak bakal pernah bosen ngingetin betapa berartinya kamu buat aku 🫶</p>
+  <p style="font-size:18px;">dan sebelum kamu buka yang terakhir ini, tarik napas dulu ya... karena yang berikutnya dari hati banget 🤍</p>
+  <button class="wiggle-btn" onclick="next('s6')">open this ₍ᐢ._.ᐢ₎♡ ༘</button>
+</section>
+
+<!-- SLIDE 6 -->
+<section id="s6" class="slide">
+  <h1>Happy Birthday, Rama sayangku cintaku maniskuuuu𐔌՞꜆.  ̫.꜀՞𐦯!!</h1>
+  <div class="typing" id="typingBox"></div>
+</section>
+
+</div>
+
+<!-- Confetti -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+<!-- Audio -->
+<audio id="loverAudio" preload="auto" loop>
+  <source src="https://files.catbox.moe/qe4f94.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+function next(id){
+  slides.forEach(s => s.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  window.scrollTo(0,0);
+  if(id === 's6') startFinal();
+}
+
+function checkName() {
+  const name = document.getElementById("nameField").value.trim();
+  if (!name) {
+    alert("ehh tulis dulu namanya dong 😚💕");
+    return;
+  }
+  if (name.toLowerCase() !== "rama") {
+    alert(`hmm tapi ini bukan Rama yaa? 😝 coba ketik "Rama" biar bisa lanjut 💞`);
+    return;
+  }
+  next('s2');
+}
+
+function startFinal(){
+  const text = `it’s your special dayy, my love and i just wanna remind you how proud i am of you 🥹💞
+selamat bertumbuh ya sayangku cintaku manisku. semoga di umur yang baru ini kamu semakin jadi pribadi yang lembut tapi kuat, bijak tapi tetap hangat, dan selalu penuh kasih di setiap langkahmu.
+aku selalu kagum liat gimana kamu berjuang pelan-pelan, ngelangkah meski kadang kamu ngerasa capek, tapi tetap punya semangat buat jadi lebih baik.
+semoga Allah selalu jagain setiap langkahmu, nuntun kamu ke arah yang indah, dan ngasih keajaiban di setiap jalan kehidupan yang kamu pilih 🌷
+aku cuma pengen kamu tau, kamu pantas buat semua hal baik di dunia ini buat kebahagiaan, ketenangan, dan cinta yang tulus dari orang-orang yang sayang sama kamu.
+semoga di sekitarmu selalu ada pelukan yang hangat, tawa yang tulus, dan orang-orang yang ngasih kamu rasa “home”.
+whatever u ask, may u receive. whatever u seek, may u find. whatever u wish, may it be fulfilled in the most beautiful way possible ✨
+thank u for being you, for being the kindest, funniest, most genuine person i know. aku bersyukur banget bisa kenal dan sayang sama kamu.
+semoga tahun ini penuh sama hal-hal kecil yang bikin kamu senyum tanpa sadar, lebih banyak damai di hati, dan momen-momen hangat yang bikin kamu ngerasa dicintai dengan cara paling lembut 🌷🌙
+i’ll always be here, cheering for you, loving you in every version of you — now and always, my dearest Rama 🎂💐💕`;
+
+  const box = document.getElementById('typingBox');
+  const audio = document.getElementById('loverAudio');
+  box.textContent = '';
+  let i = 0;
+  let vol = 0;
+  audio.volume = 0;
+  audio.play();
+
+  // mulai confetti dari awal slide 6
+  startConfetti();
+
+  const fade = setInterval(() => {
+    vol += 0.02;
+    audio.volume = Math.min(vol, 0.7);
+    if (vol >= 0.7) clearInterval(fade);
+  }, 200);
+
+  const type = setInterval(() => {
+    box.textContent = text.slice(0, i++);
+    if (i >= text.length) clearInterval(type);
+  }, 30);
+}
+
+// confetti pastel cantik
+function startConfetti() {
+  const duration = 8000; 
+  const end = Date.now() + duration;
+  const colors = ['#ffb6c1','#ffd700','#b0e0e6','#d8bfd8','#f0c8ff'];
+  (function frame(){
+    confetti({
+      particleCount: 10,
+      startVelocity: 30,
+      spread: 360,
+      ticks: 70,
+      origin:{x:Math.random(), y:Math.random()-0.2},
+      colors: colors
+    });
+    if(Date.now() < end) requestAnimationFrame(frame);
+  })();
+}
+</script>
+</body>
+</html>
